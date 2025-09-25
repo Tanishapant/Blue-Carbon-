@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="images/logo5.png" />
+    <title>Blue Carbon Registry - Blockchain-Based MRV System</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <div class="logo">CarbonKosh</div>
+            <div></div>
+            <ul class="nav-links">
+                <li><a href="#landing">Home</a></li>
+                <li><a href="#dashboard">Dashboard</a></li>
+                <li><a href="#add-project">Add Project</a></li>
+                <li><a href="#explorer">Registry</a></li>
+                <li><a href="#wallet">Wallet</a></li>
+                <li><a href="#analytics">Analytics</a></li>
+                <li><a href="#auth">Login</a></li>
+            </ul>
+            <a href="#auth" class="cta-btn">Get Started</a>
+        </div>
+    </nav>
+
+    <!-- Landing Page -->
+    <section id="landing" class="page">
+        <div class="hero">
+            <div class="container">
+                <h1>Transparent Blue Carbon Tracker Using Blockchain</h1>
+                <p>Empowering governments, NGOs, and communities to monitor, report, and verify mangrove, seagrass, and wetland projects for a sustainable future.</p>
+                <a href="#auth" class="cta-btn">Get Started</a>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="container">
+                <h2>Why Blue Carbon Matters</h2>
+                <div class="grid">
+                    <div class="card">
+                        <i class="fas fa-leaf"></i>
+                        <h3>Mangroves & Seagrass</h3>
+                        <p>Coastal ecosystems that sequester carbon, protecting against climate change.</p>
+                    </div>
+                    <div class="card">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>Blockchain Transparency</h3>
+                        <p>Immutable records ensure trust and prevent double-counting of credits.</p>
+                    </div>
+                    <div class="card">
+                        <i class="fas fa-globe"></i>
+                        <h3>Climate Benefits</h3>
+                        <p>Track CO₂ absorption and restoration impacts in real-time.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section bg-muted">
+            <div class="container">
+                <h2>How It Works</h2>
+                <div class="process-steps">
+                    <div class="step">
+                        <div class="step-number">1</div>
+                        <h3>Project Registration</h3>
+                        <p>Register your blue carbon project with location, area, and details.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">2</div>
+                        <h3>Verification</h3>
+                        <p>Experts verify the project data and carbon sequestration potential.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">3</div>
+                        <h3>Tokenization</h3>
+                        <p>Carbon credits are tokenized on the blockchain for transparency.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">4</div>
+                        <h3>Monitoring</h3>
+                        <p>Continuous monitoring ensures ongoing compliance and impact tracking.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Authentication Page -->
+    <section id="auth" class="page">
+        <div class="auth">
+            <div class="auth-form">
+                <h2>Login to BlueCarbon Registry</h2>
+                <form id="login-form">
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" required placeholder="your.email@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" required placeholder="Enter your password">
+                    </div>
+                    <div class="form-group">
+                        <label for="role">Role</label>
+                        <select id="role">
+                            <option value="">Select your role</option>
+                            <option>Government</option>
+                            <option>NGO</option>
+                            <option>Researcher</option>
+                            <option>Public</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="cta-btn" style="width: 100%; margin-top: 1rem;">Login</button>
+                </form>
+                <p style="text-align: center; margin-top: 1rem;">Don't have an account? <a href="#" style="color: var(--primary);">Sign Up</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dashboard -->
+    <section id="dashboard" class="page dashboard">
+        <div class="container">
+            <h1 style="margin-bottom: 2rem;">Dashboard Overview</h1>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">150</div>
+                    <div class="stat-label">Total Projects</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">12,500</div>
+                    <div class="stat-label">Carbon Credits</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">8,250</div>
+                    <div class="stat-label">Hectares Restored</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">98%</div>
+                    <div class="stat-label">Verification Rate</div>
+                </div>
+            </div>
+            
+            <div class="chart-section">
+                <h3>CO₂ Absorption Over Time</h3>
+                <div class="chart-placeholder">
+                    <i class="fas fa-chart-line"></i>
+                    <p>Monthly carbon absorption metrics visualization</p>
+                </div>
+            </div>
+            
+            <div class="map-section">
+                <h3>Project Locations</h3>
+                <div class="map-placeholder">
+                    <i class="fas fa-map-marked-alt"></i>
+                    <p>Interactive map showing blue carbon project locations</p>
+                </div>
+            </div>
+            
+            <div class="transactions">
+                <h3>Recent Transactions</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Blockchain Hash</th>
+                            <th>Project</th>
+                            <th>Date</th>
+                            <th>Credits</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><a href="#" class="hash-link">0x4e3a375b...c3d2</a></td>
+                            <td>Mangrove Restoration</td>
+                            <td>2023-10-15</td>
+                            <td>2,500</td>
+                        </tr>
+                        <tr>
+                            <td><a href="#" class="hash-link">0x8b2f7cda...a7e1</a></td>
+                            <td>Seagrass Protection</td>
+                            <td>2023-10-12</td>
+                            <td>1,800</td>
+                        </tr>
+                        <tr>
+                            <td><a href="#" class="hash-link">0x1c9d82ef...f4b6</a></td>
+                            <td>Wetland Conservation</td>
+                            <td>2023-10-08</td>
+                            <td>3,200</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Add Project Page -->
+    <section id="add-project" class="page add-project">
+        <div class="container">
+            <h1>Add New Project</h1>
+            
+            <form class="project-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="project-name">Project Name</label>
+                        <input type="text" id="project-name" required placeholder="e.g., Sundarbans Mangrove Restoration">
+                    </div>
+                    <div class="form-group">
+                        <label for="project-location">Location</label>
+                        <input type="text" id="project-location" required placeholder="Country, Region">
+                    </div>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="project-type">Project Type</label>
+                        <select id="project-type">
+                            <option value="">Select type</option>
+                            <option>Mangrove</option>
+                            <option>Seagrass</option>
+                            <option>Salt Marsh</option>
+                            <option>Other Wetland</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="project-area">Area (hectares)</label>
+                        <input type="number" id="project-area" required placeholder="Area in hectares">
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="project-description">Project Description</label>
+                    <textarea id="project-description" rows="4" placeholder="Describe the project goals, methods, and expected impact"></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label>Supporting Documents</label>
+                    <div class="file-upload">
+                        <i class="fas fa-cloud-upload-alt"></i>
+                        <p>Drag & drop files here or click to browse</p>
+                        <input type="file" id="project-files" multiple>
+                    </div>
+                </div>
+                
+                <button type="submit" class="cta-btn">Submit Project</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Registry Explorer Page -->
+    <section id="explorer" class="page explorer">
+        <div class="container">
+            <h1>Project Registry Explorer</h1>
+            
+            <div class="search-filter">
+                <input type="text" placeholder="Search projects..." class="search-input">
+                <select class="filter-select">
+                    <option value="">All Statuses</option>
+                    <option>Verified</option>
+                    <option>Pending</option>
+                    <option>Rejected</option>
+                </select>
+                <select class="filter-select">
+                    <option value="">All Types</option>
+                    <option>Mangrove</option>
+                    <option>Seagrass</option>
+                    <option>Salt Marsh</option>
+                </select>
+                <button class="filter-btn">Apply Filters</button>
+            </div>
+            
+            <div class="registry-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Status</th>
+                            <th>Project Name</th>
+                            <th>Date</th>
+                            <th>Location</th>
+                            <th>Organization</th>
+                            <th>Blockchain Hash</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="status-badge verified">Verified</span></td>
+                            <td>Mangrove Restoration - Sundarbans</td>
+                            <td>2023-09-20</td>
+                            <td>Bangladesh</td>
+                            <td>Green Earth Initiative</td>
+                            <td><a href="#" class="hash-link">0x4e3a375b...c3d2</a></td>
+                        </tr>
+                        <tr>
+                            <td><span class="status-badge pending">Pending</span></td>
+                            <td>Seagrass Protection - Caribbean</td>
+                            <td>2023-10-05</td>
+                            <td>Caribbean Sea</td>
+                            <td>Ocean Guardians</td>
+                            <td><a href="#" class="hash-link">0x8b2f7cda...a7e1</a></td>
+                        </tr>
+                        <tr>
+                            <td><span class="status-badge verified">Verified</span></td>
+                            <td>Wetland Conservation - Everglades</td>
+                            <td>2023-08-15</td>
+                            <td>Florida, USA</td>
+                            <td>Nature Conservancy</td>
+                            <td><a href="#" class="hash-link">0x1c9d82ef...f4b6</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="pagination">
+                <button class="page-btn">Previous</button>
+                <span class="page-info">Page 1 of 5</span>
+                <button class="page-btn">Next</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carbon Credit Wallet -->
+    <section id="wallet" class="page wallet">
+        <div class="container">
+            <h1>Carbon Credit Wallet</h1>
+            
+            <div class="wallet-balance">
+                <div class="balance-number">12,500</div>
+                <div class="balance-label">Total Carbon Credits</div>
+            </div>
+            
+            <div class="wallet-actions">
+                <button class="wallet-btn"><i class="fas fa-exchange-alt"></i> Transfer</button>
+                <button class="wallet-btn"><i class="fas fa-download"></i> Withdraw</button>
+                <button class="wallet-btn"><i class="fas fa-history"></i> History</button>
+            </div>
+            
+            <div class="transaction-history">
+                <h3>Transaction History</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Transaction</th>
+                            <th>Amount</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>2023-10-15</td>
+                            <td>Carbon Credit Purchase</td>
+                            <td>+2,500</td>
+                            <td><span class="status-badge completed">Completed</span></td>
+                        </tr>
+                        <tr>
+                            <td>2023-10-10</td>
+                            <td>Carbon Credit Sale</td>
+                            <td>-1,200</td>
+                            <td><span class="status-badge completed">Completed</span></td>
+                        </tr>
+                        <tr>
+                            <td>2023-10-05</td>
+                            <td>Verification Reward</td>
+                            <td>+500</td>
+                            <td><span class="status-badge completed">Completed</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Analytics Page -->
+    <section id="analytics" class="page analytics">
+        <div class="container">
+            <h1>Project Analytics & Insights</h1>
+            
+            <div class="analytics-grid">
+                <div class="analytics-card">
+                    <h3>CO₂ Absorption by Region</h3>
+                    <div class="chart-placeholder tall">
+                        <i class="fas fa-chart-bar"></i>
+                        <p>Regional carbon absorption comparison chart</p>
+                    </div>
+                </div>
+                
+                <div class="analytics-card">
+                    <h3>Project Type Distribution</h3>
+                    <div class="chart-placeholder tall">
+                        <i class="fas fa-chart-pie"></i>
+                        <p>Breakdown of projects by type</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="analytics-section">
+                <h3>Restoration Impact Over Time</h3>
+                <div class="chart-placeholder">
+                    <i class="fas fa-seedling"></i>
+                    <p>Time-series visualization of restoration impact metrics</p>
+                </div>
+            </div>
+            
+            <div class="analytics-section">
+                <h3>Verification Status Heatmap</h3>
+                <div class="chart-placeholder">
+                    <i class="fas fa-map"></i>
+                    <p>Geographical heatmap of project verification status</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Basic page navigation
+        document.addEventListener('DOMContentLoaded', function() {
+            const navLinks = document.querySelectorAll('.nav-links a');
+            const pages = document.querySelectorAll('.page');
+            
+            // Hide all pages except landing initially
+            pages.forEach(page => {
+                if (page.id !== 'landing') {
+                    page.style.display = 'none';
+                }
+            });
+            
+            navLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const target = this.getAttribute('href').substring(1);
+                    
+                    // Hide all pages
+                    pages.forEach(p => p.style.display = 'none');
+                    
+                    // Show target page
+                    document.getElementById(target).style.display = 'block';
+                    
+                    // Scroll to top
+                    window.scrollTo(0, 0);
+                });
+            });
+            
+            // Simple form submission handling
+            const loginForm = document.getElementById('login-form');
+            if (loginForm) {
+                loginForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    alert('Login functionality would connect to authentication system.');
+                });
+            }
+        });
+    </script>
+</body>
+</html>
